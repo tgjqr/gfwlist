@@ -1,4 +1,4 @@
 # gfwlist
 ## raw -> json, based on [v2ray-rules-dat](https://github.com/Loyalsoldier/v2ray-rules-dat)
-Sat Dec 19 12:00:26 AM CST 2026
+Sat Dec 19 06:00:24 AM CST 2026
 
